@@ -1,0 +1,674 @@
+[
+  {
+    "rsid": "rs4988235",
+    "gene": "MCM6/LCT",
+    "trait": "Lactose tolerance",
+    "category": "Trait",
+    "interpretations": {
+      "AA": "Likely lactase persistent - tolerates lactose into adulthood.",
+      "AG": "Likely lactase persistent - carries one copy of the persistence allele.",
+      "GG": "Likely lactase non-persistent - may be lactose intolerant as an adult."
+    },
+    "citation": "Enattah et al. 2002, Nat Genet"
+  },
+  {
+    "rsid": "rs1815739",
+    "gene": "ACTN3",
+    "trait": "Muscle fiber type (\"sprinter gene\")",
+    "category": "Trait",
+    "interpretations": {
+      "CC": "Produces alpha-actinin-3; associated with power/sprint-oriented muscle fiber.",
+      "CT": "One functional copy; mixed power/endurance association.",
+      "TT": "Alpha-actinin-3 deficient; associated more with endurance-oriented muscle fiber."
+    },
+    "citation": "Yang et al. 2003, Am J Hum Genet"
+  },
+  {
+    "rsid": "rs53576",
+    "gene": "OXTR",
+    "trait": "Empathy/prosocial behavior (weakly replicated)",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "Some studies associate this with higher empathy/prosocial behavior.",
+      "AG": "Intermediate association in the studies below.",
+      "AA": "Some studies associate this with lower empathy/prosocial behavior."
+    },
+    "citation": "Rodrigues et al. 2009, PNAS (small effect size, weakly replicated)"
+  },
+  {
+    "rsid": "rs1801133",
+    "gene": "MTHFR",
+    "trait": "MTHFR C677T folate metabolism (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Normal MTHFR enzyme activity.",
+      "CT": "Intermediate MTHFR enzyme activity.",
+      "TT": "Reduced MTHFR enzyme activity; discuss folate status with a clinician if relevant."
+    },
+    "citation": "Frosst et al. 1995, Nat Genet"
+  },
+  {
+    "rsid": "rs429358",
+    "gene": "APOE",
+    "trait": "APOE e4 status, part 1 of 2 (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Does not carry the e4-defining allele at this position.",
+      "CT": "Carries one copy of the e4-defining allele at this position; combine with rs7412 for full APOE genotype.",
+      "CC": "Carries two copies of the e4-defining allele at this position; combine with rs7412 for full APOE genotype."
+    },
+    "citation": "Farrer et al. 1997, JAMA -- interpret only alongside rs7412, and with a clinician"
+  },
+  {
+    "rsid": "rs7412",
+    "gene": "APOE",
+    "trait": "APOE e2 status, part 2 of 2 (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Does not carry the e2-defining allele at this position.",
+      "CT": "Carries one copy of the e2-defining allele at this position; combine with rs429358 for full APOE genotype.",
+      "TT": "Carries two copies of the e2-defining allele at this position; combine with rs429358 for full APOE genotype."
+    },
+    "citation": "Farrer et al. 1997, JAMA -- interpret only alongside rs429358, and with a clinician"
+  },
+  {
+    "rsid": "rs12913832",
+    "gene": "HERC2",
+    "trait": "Eye color",
+    "category": "Trait",
+    "interpretations": {
+      "AA": "Strong association with blue eyes.",
+      "AG": "Association with green or hazel eyes.",
+      "GG": "Strong association with brown eyes."
+    },
+    "citation": "Eiberg et al. 2008, Hum Genet"
+  },
+  {
+    "rsid": "rs1800497",
+    "gene": "ANKK1/DRD2",
+    "trait": "Dopamine receptor density (Taq1A)",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "Typical dopamine D2 receptor density in studied populations.",
+      "AG": "Reduced dopamine D2 receptor density reported in some studies.",
+      "AA": "Reduced dopamine D2 receptor density reported in some studies."
+    },
+    "citation": "Neville et al. 2004, Hum Mutat"
+  },
+  {
+    "rsid": "rs1799971",
+    "gene": "OPRM1",
+    "trait": "Opioid receptor sensitivity (research interest)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "AA": "Common variant; typical reported opioid receptor sensitivity.",
+      "AG": "Carries one copy of the A118G variant studied for altered opioid response.",
+      "GG": "Carries two copies of the A118G variant studied for altered opioid response."
+    },
+    "citation": "Bond et al. 1998, PNAS -- research interest only, not a prescribing guide"
+  },
+  {
+    "rsid": "rs4680",
+    "gene": "COMT",
+    "trait": "Dopamine breakdown (\"warrior vs. worrier\")",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "\"Warrior\" variant (Val/Val) - faster dopamine breakdown, studied for stress resilience.",
+      "AG": "Intermediate (Val/Met) dopamine breakdown rate.",
+      "AA": "\"Worrier\" variant (Met/Met) - slower dopamine breakdown, studied for higher baseline focus/sensitivity to stress."
+    },
+    "citation": "Meyer-Lindenberg et al. 2006, PNAS"
+  },
+  {
+    "rsid": "rs731236",
+    "gene": "VDR",
+    "trait": "Vitamin D receptor variant (Taq1)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Common Taq1 VDR genotype.",
+      "CT": "Heterozygous Taq1 VDR genotype; some studies link to differences in vitamin D metabolism.",
+      "CC": "Homozygous variant Taq1 VDR genotype; some studies link to differences in vitamin D metabolism."
+    },
+    "citation": "Uitterlinden et al. 2004, Gene"
+  },
+  {
+    "rsid": "rs602662",
+    "gene": "FUT2",
+    "trait": "Secretor status (ABO antigen secretion, B12/gut microbiome interest)",
+    "category": "Trait",
+    "interpretations": {
+      "AA": "Likely a \"secretor\" - ABO antigens present in saliva/mucus; linked to gut microbiome composition studies.",
+      "AG": "Likely a \"secretor\" (one functional copy).",
+      "GG": "Likely a \"non-secretor\"; some studies link this to lower B12 levels and norovirus resistance."
+    },
+    "citation": "Soejima & Koda 2005, Ann Hum Genet"
+  },
+  {
+    "rsid": "rs3827760",
+    "gene": "EDAR",
+    "trait": "Hair thickness / tooth shape, strong East Asian ancestry marker",
+    "category": "Ancestry",
+    "interpretations": {
+      "AA": "Derived variant most common in East Asian/Indigenous American populations; associated with thicker hair shafts.",
+      "AG": "Carries one copy of the derived variant.",
+      "GG": "Ancestral variant, most common outside East Asia/the Americas."
+    },
+    "citation": "Fujimoto et al. 2008, Hum Mol Genet"
+  },
+  {
+    "rsid": "rs1426654",
+    "gene": "SLC24A5",
+    "trait": "Skin pigmentation, major light/dark skin determinant",
+    "category": "Ancestry",
+    "interpretations": {
+      "AA": "Derived variant associated with lighter skin pigmentation, common in European ancestry.",
+      "AG": "Carries one copy of the derived variant.",
+      "GG": "Ancestral variant associated with darker skin pigmentation, common in African/East Asian ancestry."
+    },
+    "citation": "Lamason et al. 2005, Science"
+  },
+  {
+    "rsid": "rs16891982",
+    "gene": "SLC45A2",
+    "trait": "Skin pigmentation",
+    "category": "Ancestry",
+    "interpretations": {
+      "GG": "Derived variant associated with lighter skin pigmentation, common in European ancestry.",
+      "CG": "Carries one copy of the derived variant.",
+      "CC": "Ancestral variant associated with darker skin pigmentation."
+    },
+    "citation": "Soejima et al. 2006, Int J Legal Med"
+  },
+  {
+    "rsid": "rs17822931",
+    "gene": "ABCC11",
+    "trait": "Earwax type and body odor",
+    "category": "Trait",
+    "interpretations": {
+      "CC": "Wet earwax; typically associated with normal apocrine sweat/body odor production.",
+      "CT": "Wet earwax (one functional copy).",
+      "TT": "Dry, flaky earwax; typically associated with reduced apocrine sweat odor production. Common in East Asian ancestry."
+    },
+    "citation": "Yoshiura et al. 2006, Nat Genet"
+  },
+  {
+    "rsid": "rs713598",
+    "gene": "TAS2R38",
+    "trait": "Bitter taste perception (PTC/PROP tasting)",
+    "category": "Trait",
+    "interpretations": {
+      "CC": "Likely a taster - perceives PTC/PROP-like bitter compounds strongly.",
+      "CG": "Likely an intermediate taster.",
+      "GG": "Likely a non-taster - perceives PTC/PROP-like bitter compounds weakly or not at all."
+    },
+    "citation": "Kim et al. 2003, Science"
+  },
+  {
+    "rsid": "rs4477212",
+    "gene": "(intergenic)",
+    "trait": "Common ancestry-informative marker",
+    "category": "Ancestry",
+    "interpretations": {
+      "AA": "Common genotype used as a population-frequency marker in ancestry panels.",
+      "AG": "Common genotype used as a population-frequency marker in ancestry panels.",
+      "GG": "Common genotype used as a population-frequency marker in ancestry panels."
+    },
+    "citation": "1000 Genomes Project Consortium 2015, Nature"
+  },
+  {
+    "rsid": "rs2814778",
+    "gene": "ACKR1/DARC",
+    "trait": "Duffy blood group / malaria resistance marker",
+    "category": "Ancestry",
+    "interpretations": {
+      "CC": "Duffy-null genotype; associated with resistance to Plasmodium vivax malaria, common in West African ancestry.",
+      "CT": "Carries one copy of the Duffy-null allele.",
+      "TT": "Duffy-positive genotype, common outside sub-Saharan Africa."
+    },
+    "citation": "Miller et al. 1976, N Engl J Med"
+  },
+  {
+    "rsid": "rs1042713",
+    "gene": "ADRB2",
+    "trait": "Beta-2 adrenergic receptor variant (exercise/asthma-drug research interest)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "AA": "Gly16 homozygous - studied for differences in response to beta-agonist medications and exercise training.",
+      "AG": "Heterozygous Gly16/Arg16.",
+      "GG": "Arg16 homozygous - studied for differences in response to beta-agonist medications and exercise training."
+    },
+    "citation": "Drysdale et al. 2000, PNAS -- research interest only, not a prescribing guide"
+  },
+  {
+    "rsid": "rs662799",
+    "gene": "APOA5",
+    "trait": "Triglyceride levels (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "AA": "Associated with higher average triglyceride levels in studied populations.",
+      "AG": "Intermediate association.",
+      "GG": "Common/reference genotype for this marker."
+    },
+    "citation": "Pennacchio et al. 2001, Science"
+  },
+  {
+    "rsid": "rs4244285",
+    "gene": "CYP2C19",
+    "trait": "CYP2C19*2 clopidogrel (Plavix) metabolism (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Normal (extensive) metabolizer - typical clopidogrel activation.",
+      "GA": "Intermediate metabolizer - reduced clopidogrel activation.",
+      "AA": "Poor metabolizer (CYP2C19*2/*2) - substantially reduced clopidogrel activation; a CPIC-recognized marker discussed with a cardiologist before relying on clopidogrel."
+    },
+    "citation": "Mega et al. 2009, NEJM; CPIC guideline (Scott et al. 2013)"
+  },
+  {
+    "rsid": "rs12248560",
+    "gene": "CYP2C19",
+    "trait": "CYP2C19*17 rapid drug metabolism (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "CC": "Normal metabolizer.",
+      "CT": "Rapid metabolizer (one *17 copy) - faster clearance of some CYP2C19 drugs.",
+      "TT": "Ultrarapid metabolizer (*17/*17) - faster clearance of some CYP2C19 drugs, including some antidepressants and PPIs."
+    },
+    "citation": "Sibbing et al. 2010, Eur Heart J"
+  },
+  {
+    "rsid": "rs9923231",
+    "gene": "VKORC1",
+    "trait": "Warfarin dose sensitivity (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Typically needs standard/higher warfarin doses.",
+      "GA": "Intermediate warfarin sensitivity.",
+      "AA": "Higher warfarin sensitivity - typically needs a lower dose; a CPIC-recognized dosing marker used alongside CYP2C9."
+    },
+    "citation": "Rieder et al. 2005, NEJM"
+  },
+  {
+    "rsid": "rs1799853",
+    "gene": "CYP2C9",
+    "trait": "CYP2C9*2 warfarin/NSAID metabolism (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "CC": "Normal metabolizer.",
+      "CT": "Intermediate metabolizer - reduced CYP2C9 activity.",
+      "TT": "Poor metabolizer - reduced clearance of warfarin and some NSAIDs; discuss dosing with a clinician."
+    },
+    "citation": "Aithal et al. 1999, Lancet"
+  },
+  {
+    "rsid": "rs1057910",
+    "gene": "CYP2C9",
+    "trait": "CYP2C9*3 warfarin/NSAID metabolism (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "AA": "Normal metabolizer.",
+      "AC": "Intermediate metabolizer - reduced CYP2C9 activity.",
+      "CC": "Poor metabolizer - reduced clearance of warfarin and some NSAIDs; discuss dosing with a clinician."
+    },
+    "citation": "Aithal et al. 1999, Lancet"
+  },
+  {
+    "rsid": "rs4149056",
+    "gene": "SLCO1B1",
+    "trait": "Statin-induced myopathy risk (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "TT": "Normal SLCO1B1 transporter function.",
+      "TC": "Intermediate transporter function - somewhat increased statin myopathy risk.",
+      "CC": "Reduced transporter function - a CPIC-recognized marker for increased simvastatin-associated myopathy risk; discuss statin choice/dose with a clinician."
+    },
+    "citation": "SEARCH Collaborative Group (Link et al.) 2008, NEJM"
+  },
+  {
+    "rsid": "rs1800462",
+    "gene": "TPMT",
+    "trait": "TPMT*2 thiopurine drug toxicity risk (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Normal TPMT enzyme activity.",
+      "GC": "Intermediate TPMT activity - increased thiopurine (azathioprine/mercaptopurine) toxicity risk.",
+      "CC": "Low/deficient TPMT activity - a CPIC-recognized marker for high thiopurine toxicity risk; discuss with a clinician before starting these drugs."
+    },
+    "citation": "Relling et al. 2019 CPIC guideline, Clin Pharmacol Ther"
+  },
+  {
+    "rsid": "rs1800460",
+    "gene": "TPMT",
+    "trait": "TPMT*3B thiopurine drug toxicity risk (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Normal TPMT enzyme activity.",
+      "GA": "Intermediate TPMT activity - increased thiopurine toxicity risk.",
+      "AA": "Low TPMT activity - increased thiopurine toxicity risk; discuss with a clinician before starting these drugs."
+    },
+    "citation": "Relling et al. 2019 CPIC guideline, Clin Pharmacol Ther"
+  },
+  {
+    "rsid": "rs1142345",
+    "gene": "TPMT",
+    "trait": "TPMT*3C thiopurine drug toxicity risk (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "AA": "Normal TPMT enzyme activity.",
+      "AG": "Intermediate TPMT activity - increased thiopurine toxicity risk.",
+      "GG": "Low TPMT activity - increased thiopurine toxicity risk; discuss with a clinician before starting these drugs."
+    },
+    "citation": "Relling et al. 2019 CPIC guideline, Clin Pharmacol Ther"
+  },
+  {
+    "rsid": "rs3918290",
+    "gene": "DPYD",
+    "trait": "DPYD*2A fluoropyrimidine (5-FU/capecitabine) toxicity risk (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Normal DPD enzyme activity.",
+      "GA": "Reduced DPD activity - a CPIC-recognized marker for increased fluoropyrimidine chemotherapy toxicity risk.",
+      "AA": "Deficient DPD activity - high fluoropyrimidine chemotherapy toxicity risk; this is discussed with an oncologist before dosing, not something to self-interpret."
+    },
+    "citation": "Amstutz et al. 2018 CPIC guideline, Clin Pharmacol Ther"
+  },
+  {
+    "rsid": "rs1801280",
+    "gene": "NAT2",
+    "trait": "Isoniazid acetylation rate (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "TT": "Fast acetylator - faster clearance of isoniazid and some other drugs.",
+      "TC": "Intermediate acetylator.",
+      "CC": "Slow acetylator - slower clearance of isoniazid; associated with increased toxicity risk on standard dosing."
+    },
+    "citation": "Hein 2002, Pharmacogenetics"
+  },
+  {
+    "rsid": "rs1050828",
+    "gene": "G6PD",
+    "trait": "G6PD A- variant, drug/food-induced hemolysis risk - X-linked (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "CC": "Typical G6PD activity.",
+      "CT": "Carries one copy of the A- variant; this gene is X-linked, so effects differ between XX and XY carriers - discuss with a clinician.",
+      "TT": "G6PD deficient - increased risk of hemolysis triggered by certain drugs (e.g. some antimalarials, sulfa drugs) and fava beans; this is X-linked and worth confirming with a clinician before those exposures."
+    },
+    "citation": "Beutler 1994, Blood; CPIC G6PD guideline (Gammal et al. 2023)"
+  },
+  {
+    "rsid": "rs2395029",
+    "gene": "HLA-B (tag SNP for HLA-B*57:01)",
+    "trait": "Abacavir hypersensitivity risk proxy marker (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Does not carry this tag allele for the HLA-B*57:01 risk haplotype.",
+      "GT": "Carries one copy of the tag allele associated with the HLA-B*57:01 risk haplotype.",
+      "TT": "Carries two copies of the tag allele associated with the HLA-B*57:01 risk haplotype - this is only a proxy marker, not a substitute for actual clinical HLA-B*57:01 typing before starting abacavir."
+    },
+    "citation": "Mallal et al. 2008, NEJM (PREDICT-1)"
+  },
+  {
+    "rsid": "rs3892097",
+    "gene": "CYP2D6",
+    "trait": "CYP2D6*4 drug metabolism, incl. codeine (health-adjacent, not diagnostic)",
+    "category": "Pharmacogenomic-interest",
+    "interpretations": {
+      "GG": "Normal metabolizer.",
+      "GA": "Intermediate metabolizer - reduced CYP2D6 activity.",
+      "AA": "Likely poor metabolizer - reduced activation of codeine and altered clearance of many antidepressants/antipsychotics; CYP2D6 also involves copy-number variation this single SNP can't capture, so a clinical panel is more definitive."
+    },
+    "citation": "Crews et al. 2014 CPIC codeine guideline, Clin Pharmacol Ther"
+  },
+  {
+    "rsid": "rs1333049",
+    "gene": "CDKN2B-AS1 (9p21)",
+    "trait": "Coronary artery disease risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "GG": "Reference genotype at one of the most replicated coronary artery disease GWAS loci.",
+      "GC": "Intermediate-risk genotype in the cited GWAS.",
+      "CC": "Higher-risk genotype in the cited GWAS; a common modest-effect variant, not a diagnosis."
+    },
+    "citation": "McPherson et al. 2007, Science"
+  },
+  {
+    "rsid": "rs599839",
+    "gene": "SORT1",
+    "trait": "LDL cholesterol level association (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "GG": "Reference genotype in the cited GWAS.",
+      "AG": "Intermediate association.",
+      "AA": "Associated with lower LDL cholesterol levels in the cited GWAS."
+    },
+    "citation": "Musunuru et al. 2010, Nature"
+  },
+  {
+    "rsid": "rs7903146",
+    "gene": "TCF7L2",
+    "trait": "Type 2 diabetes risk - one of the strongest common variants known (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Reference genotype, typical population-average type 2 diabetes risk.",
+      "CT": "One copy of the risk allele - moderately increased type 2 diabetes risk in the cited studies.",
+      "TT": "Two copies of the risk allele - the highest-risk group in the cited studies for this common variant; a risk factor, not a diagnosis."
+    },
+    "citation": "Grant et al. 2006, Nat Genet"
+  },
+  {
+    "rsid": "rs9939609",
+    "gene": "FTO",
+    "trait": "BMI / obesity association (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Reference genotype, typical population-average BMI association.",
+      "AT": "One copy of the variant associated with modestly higher average BMI in the cited studies.",
+      "AA": "Two copies of the variant associated with modestly higher average BMI in the cited studies; a modest population-level association, not individually predictive."
+    },
+    "citation": "Frayling et al. 2007, Science"
+  },
+  {
+    "rsid": "rs1801282",
+    "gene": "PPARG",
+    "trait": "PPARG Pro12Ala, type 2 diabetes risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Pro/Pro - the common genotype, reference type 2 diabetes risk.",
+      "CG": "Pro/Ala - one copy of the Ala variant, associated with modestly lower type 2 diabetes risk.",
+      "GG": "Ala/Ala - associated with modestly lower type 2 diabetes risk in the cited studies."
+    },
+    "citation": "Altshuler et al. 2000, Nat Genet"
+  },
+  {
+    "rsid": "rs5219",
+    "gene": "KCNJ11",
+    "trait": "KCNJ11 E23K, type 2 diabetes risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Glu23/Glu23 - reference genotype.",
+      "CT": "One copy of the Lys23 (K) variant - modestly increased type 2 diabetes risk in the cited studies.",
+      "TT": "Lys23/Lys23 - modestly increased type 2 diabetes risk in the cited studies."
+    },
+    "citation": "Gloyn et al. 2003, Diabetes"
+  },
+  {
+    "rsid": "rs2981582",
+    "gene": "FGFR2",
+    "trait": "Breast cancer common-variant risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Reference genotype in the cited GWAS.",
+      "CT": "One copy of a variant associated with modestly increased breast cancer risk in the cited GWAS.",
+      "CC": "Associated with modestly increased breast cancer risk in the cited GWAS; a common low-penetrance variant, unrelated to rare high-penetrance genes like BRCA1/2, and not a diagnosis."
+    },
+    "citation": "Easton et al. 2007, Nature"
+  },
+  {
+    "rsid": "rs10993994",
+    "gene": "MSMB",
+    "trait": "Prostate cancer common-variant risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Reference genotype in the cited GWAS.",
+      "CT": "One copy of a variant associated with modestly increased prostate cancer risk in the cited GWAS.",
+      "CC": "Associated with modestly increased prostate cancer risk in the cited GWAS; a common low-penetrance variant, not a diagnosis."
+    },
+    "citation": "Eeles et al. 2008, Nat Genet"
+  },
+  {
+    "rsid": "rs16969968",
+    "gene": "CHRNA5",
+    "trait": "Nicotine dependence association (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "GG": "Reference genotype in the cited studies.",
+      "AG": "One copy of a variant associated with increased nicotine dependence risk among smokers in the cited studies.",
+      "AA": "Associated with increased nicotine dependence risk among smokers in the cited studies."
+    },
+    "citation": "Bierut et al. 2008, Hum Mol Genet"
+  },
+  {
+    "rsid": "rs1229984",
+    "gene": "ADH1B",
+    "trait": "Alcohol metabolism speed (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "GG": "Common/reference genotype - typical alcohol metabolism speed.",
+      "AG": "One copy of the fast-metabolizing variant - faster ethanol breakdown, associated with reduced alcohol dependence risk; common in East Asian populations.",
+      "AA": "Fast-metabolizing genotype - associated with reduced alcohol dependence risk in the cited studies."
+    },
+    "citation": "Whitfield 2002, Alcohol Alcohol"
+  },
+  {
+    "rsid": "rs671",
+    "gene": "ALDH2",
+    "trait": "Alcohol flush reaction (\"Asian flush\") (health-adjacent, not diagnostic)",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "Normal ALDH2 enzyme activity - typical alcohol tolerance.",
+      "AG": "Reduced ALDH2 activity - prone to the flush reaction (facial flushing, rapid heartbeat) after drinking alcohol; also linked to increased esophageal cancer risk with continued heavy drinking.",
+      "AA": "ALDH2 deficient - strong flush reaction and alcohol intolerance; very common in East Asian populations."
+    },
+    "citation": "Harada et al. 1981, Lancet; Brooks et al. 2009, PLoS Med"
+  },
+  {
+    "rsid": "rs3798220",
+    "gene": "LPA",
+    "trait": "Lipoprotein(a) level / cardiovascular risk (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Common/reference genotype.",
+      "CT": "One copy of a variant associated with higher lipoprotein(a) levels and modestly increased cardiovascular risk in the cited studies.",
+      "TT": "Associated with higher lipoprotein(a) levels and modestly increased cardiovascular risk in the cited studies."
+    },
+    "citation": "Clarke et al. 2009, NEJM"
+  },
+  {
+    "rsid": "rs6265",
+    "gene": "BDNF",
+    "trait": "BDNF Val66Met, memory/neuroplasticity",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "Val/Val - the common genotype, typical activity-dependent BDNF secretion in the cited studies.",
+      "AG": "Val/Met - one copy of the Met variant, studied for subtle differences in episodic memory.",
+      "AA": "Met/Met - studied for subtle differences in activity-dependent BDNF secretion and episodic memory."
+    },
+    "citation": "Egan et al. 2003, Cell"
+  },
+  {
+    "rsid": "rs6323",
+    "gene": "MAOA",
+    "trait": "\"Warrior gene\" behavioral association (very weakly/inconsistently replicated)",
+    "category": "Trait",
+    "interpretations": {
+      "GG": "One commonly studied genotype in this heavily-debated literature.",
+      "GT": "Heterozygous genotype.",
+      "TT": "The other commonly studied genotype - popular media dubbed this the \"warrior gene,\" but replication across studies has been weak and inconsistent; treat any behavioral claim here with real skepticism."
+    },
+    "citation": "Sabol et al. 1998, Hum Genet (weak/inconsistent replication; media framing overstates the evidence)"
+  },
+  {
+    "rsid": "rs25531",
+    "gene": "SLC6A4",
+    "trait": "Serotonin transporter variant, mood/anxiety (weakly replicated)",
+    "category": "Trait",
+    "interpretations": {
+      "AA": "One commonly studied genotype in this literature.",
+      "AG": "Heterozygous genotype.",
+      "GG": "The other commonly studied genotype - associations with mood/anxiety traits have small effect sizes and inconsistent replication across studies."
+    },
+    "citation": "Hu et al. 2006, Am J Hum Genet (small effect size, weakly replicated)"
+  },
+  {
+    "rsid": "rs1801260",
+    "gene": "CLOCK",
+    "trait": "Circadian chronotype (\"morning/evening person\")",
+    "category": "Trait",
+    "interpretations": {
+      "TT": "Common/reference genotype.",
+      "CT": "One copy of a variant studied for association with evening-leaning chronotype.",
+      "CC": "Studied for association with evening-leaning chronotype (a later natural sleep/wake preference) in the cited research."
+    },
+    "citation": "Ebisawa et al. 2001, EMBO Rep"
+  },
+  {
+    "rsid": "rs1800795",
+    "gene": "IL6",
+    "trait": "IL-6 inflammatory response level (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "GG": "Associated with higher IL-6 production in the cited studies.",
+      "GC": "Intermediate association.",
+      "CC": "Associated with lower IL-6 production in the cited studies."
+    },
+    "citation": "Fishman et al. 1998, J Clin Invest"
+  },
+  {
+    "rsid": "rs16944",
+    "gene": "IL1B",
+    "trait": "IL-1beta inflammatory response variant (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Common/reference genotype.",
+      "CT": "One copy of a variant studied for altered inflammatory response and gastric cancer risk in the cited research.",
+      "TT": "Studied for altered inflammatory response and gastric cancer risk in the cited research; a modest population-level association, not a diagnosis."
+    },
+    "citation": "El-Omar et al. 2000, Nature"
+  },
+  {
+    "rsid": "rs2228570",
+    "gene": "VDR",
+    "trait": "Vitamin D receptor variant (FokI)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "CC": "Common FokI VDR genotype.",
+      "CT": "Heterozygous FokI VDR genotype; some studies link to differences in vitamin D receptor protein length/activity.",
+      "TT": "Homozygous variant FokI VDR genotype; some studies link to differences in vitamin D receptor protein length/activity."
+    },
+    "citation": "Arai et al. 1997, J Bone Miner Res"
+  },
+  {
+    "rsid": "rs1544410",
+    "gene": "VDR",
+    "trait": "Vitamin D receptor variant (BsmI)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "AA": "Common BsmI VDR genotype.",
+      "AG": "Heterozygous BsmI VDR genotype; some studies link to differences in bone mineral density.",
+      "GG": "Homozygous variant BsmI VDR genotype; some studies link to differences in bone mineral density."
+    },
+    "citation": "Morrison et al. 1994, Nature"
+  },
+  {
+    "rsid": "rs4880",
+    "gene": "SOD2",
+    "trait": "SOD2 Val16Ala, antioxidant enzyme variant (health-adjacent, not diagnostic)",
+    "category": "Health-adjacent (not diagnostic)",
+    "interpretations": {
+      "TT": "Val/Val - studied for differences in mitochondrial-targeting efficiency of this antioxidant enzyme.",
+      "CT": "Val/Ala - intermediate.",
+      "CC": "Ala/Ala - studied for differences in mitochondrial-targeting efficiency of this antioxidant enzyme."
+    },
+    "citation": "Shimoda-Matsubayashi et al. 1996, Biochem Biophys Res Commun"
+  }
+]
